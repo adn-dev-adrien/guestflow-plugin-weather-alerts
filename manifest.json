@@ -1,7 +1,7 @@
 {
   "id": "weather-alerts",
   "name": "Vigilance Météo-France",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Prévient le voyageur d’une alerte météo à l’arrivée.",
   "icon": "thunderstorm",
   "group": "stay",
@@ -15,7 +15,7 @@
     }
   ],
   "guestflow": ">=3.10.0",
-  "sdk": "^2.92.0",
+  "sdk": "^2.102.0",
   "changelog": {
     "1.0.0": [
       "Première version publiée en paquet."
@@ -56,6 +56,10 @@
     "1.4.0": [
       "Le plugin se règle dans Paramètres › Plugins, avec les autres plugins.",
       "Demande le SDK 2.92.0 de GuestFlow."
+    ],
+    "1.4.1": [
+      "L'interface du plugin est reconstruite avec des outils à jour ; rien ne change à l'écran.",
+      "Demande le SDK 2.102.0 de GuestFlow."
     ]
   }
 }
